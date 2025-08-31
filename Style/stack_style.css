@@ -1,0 +1,127 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f0f0f0;
+}
+
+#controls {
+  margin: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  background: #6661d4;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #514ba8;
+}
+
+
+.node {
+  height: 40px;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateY(0) scale(1);
+  opacity: 1;
+   padding:5px;
+}
+
+
+.c_node {
+  height: 40px;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateY(0) scale(1);
+  opacity: 1;
+   padding:5px;
+}
+
+.node:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.c_node:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.node.popping {
+  transform: translateY(-60px) scale(0.8);
+  opacity: 0;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+}
+
+#stackContainer {
+  border: solid 2px blue;
+  border-radius: 10px;
+  width: fit-content;
+  margin: 20px;
+}
+
+#index {
+  border: solid 2px blue;
+  border-radius: 10px;
+  width: fit-content;
+  margin-top: 20px;
+  margin-right: 20px;
+  font-size: 30px;
+}
+
+
+
+#visualizer {
+  display: flex;
+  height: 800px;
+  margin: 20px auto;
+}
+
+#left {
+  width: 50%;
+  border-radius: 10px;
+  margin: 20px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#right {
+  width: 50%;
+  border-radius: 10px;
+  margin: 20px;
+  background: white;
+  align-items: flex-start;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.s_right {
+  border-radius: 10px;
+  margin: 20px;
+  display: flex;
+  background: white;
+  align-items: flex-start;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}

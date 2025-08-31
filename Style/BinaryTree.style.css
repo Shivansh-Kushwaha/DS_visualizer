@@ -1,0 +1,153 @@
+.b_right{
+  border-radius: 10px;
+  margin: 20px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.traversal-buttons {
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.traversal-buttons button {
+    font-size: 14px;
+    padding: 10px;
+}
+
+#treeContainer {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: auto;
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+}
+
+.tree-node {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    z-index: 10;
+}
+
+.tree-node:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Animation states */
+.tree-node.inserting {
+    transform: scale(0) rotate(180deg);
+    opacity: 0;
+}
+
+.tree-node.deleting {
+    transform: scale(0) rotate(-180deg);
+    opacity: 0;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+}
+
+.tree-node.searching {
+    background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+    transform: scale(1.2);
+    box-shadow: 0 0 25px rgba(255, 165, 0, 0.8);
+    animation: pulse 0.8s infinite;
+}
+
+.tree-node.found {
+    background: linear-gradient(135deg, #00ff00 0%, #32cd32 100%);
+    transform: scale(1.3);
+    box-shadow: 0 0 30px rgba(0, 255, 0, 0.8);
+    animation: foundPulse 1s infinite;
+}
+
+.tree-node.traversing {
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+    transform: scale(1.2);
+    box-shadow: 0 0 25px rgba(255, 20, 147, 0.6);
+}
+
+.tree-edge {
+    position: absolute;
+    background: #6c757d;
+    transform-origin: left center;
+    z-index: 5;
+    transition: all 0.3s ease;
+}
+
+.tree-edge.highlight {
+    background: #ffa500;
+    height: 4px !important;
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.6);
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1.2);
+    }
+
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+@keyframes foundPulse {
+
+    0%,
+    100% {
+        transform: scale(1.3);
+    }
+
+    50% {
+        transform: scale(1.4);
+    }
+}
+
+
+.status {
+    font-weight: bold;
+    border-radius: 10px;
+    margin: 20px;
+    height:50px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    line-height: 50px;
+}
+
+.success {
+    color: #28a745;
+}
+
+.error {
+    color: #dc3545;
+}
+
+.info {
+    color: #17a2b8;
+}
+
+#traversalResult {
+    font-weight: bold;
+    border-radius: 10px;
+    margin: 20px;
+    height:50px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    line-height: 50px;
+}
